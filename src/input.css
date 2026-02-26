@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer components{
+
+    .card {
+        background-color: #fff;
+        border-radius: 18px;
+        width: 280px !important;
+        height: 280px !important;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2); 
+    }
+
+    .swiper-slide-active {
+        transform: scale(1.5);
+    }
+
+    .card img {
+        height: 100%;
+    }
+}
